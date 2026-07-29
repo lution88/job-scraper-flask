@@ -49,7 +49,7 @@ def search():
 
     if keyword not in db:
         db[keyword] = keyword_job
-    print(db)
+
     return render_template("search.html", keyword=keyword, keyword_job=keyword_job)
 
 
